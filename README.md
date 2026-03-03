@@ -15,3 +15,9 @@ This project was developed as part of Prodigy InfoTech Web Development Internshi
 ⏳ Loading animation while fetching data
 ☁ Animated cloud background
 📱 Fully responsive design
+
+🛠 Technologies Used
+HTML5
+CSS3 (Glassmorphism + Animations)
+JavaScript (ES6)
+OpenWeatherMap API
