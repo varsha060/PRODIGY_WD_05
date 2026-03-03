@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App | Task-05</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="toggle-container">
+        <label class="switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+        </label>
+    </div>
+
+    <div class="container">
+        <h1>Weather App</h1>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name">
+            <button onclick="getWeather()">Search</button>
+            <button onclick="getLocationWeather()">📍</button>
+        </div>
+
+        <div class="loader" id="loader"></div>
+
+        <div class="weather-card" id="weatherCard">
+            <h2 id="cityName"></h2>
+            <img id="weatherIcon" />
+            <p id="temp"></p>
+            <p id="condition"></p>
+            <div class="extra-info">
+                <span id="humidity"></span>
+                <span id="wind"></span>
+                <span id="feels"></span>
+            </div>
+        </div>
+
+        <div class="forecast" id="forecast"></div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
